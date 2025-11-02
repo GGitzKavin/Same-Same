@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  @apply bg-bg text-fg font-inter;
+}
+
+input, select, button {
+  @apply outline-none;
+}
